@@ -1,13 +1,17 @@
 <h1 align="center">CSGO工具箱</h1>
 
+> **已停止维护**　这是组织保留的历史 fork。官网源码及项目说明请查看 [Purp16/CSGO-Toolbox](https://github.com/Purp16/CSGO-Toolbox)。
+>
+> 以下为历史说明，部分链接和在线服务可能已失效。
+
 <h4 align="center">一个为CSGO游戏的各个方面带来便利的工具集合</h4>
 
 <div align="center">
 
-[![stars](https://img.shields.io/github/stars/One-Studio/CSGO-Toolbox.svg?style=flat&color=green)](https://github.com/One-Studio/CSGO-Toolbox)
-[![fork](https://img.shields.io/github/forks/One-Studio/CSGO-Toolbox.svg?style=flat&color=critical)](https://github.com/One-Studio/CSGO-Toolbox)
-[![donate](https://img.shields.io/badge/$-donate-ff69b4.svg?style=flat)](https://github.com/One-Studio/CSGO-Toolbox#捐赠)
-[![release](https://img.shields.io/github/release/One-Studio/CSGO-Toolbox.svg?style=flat&color=blue)](https://github.com/One-Studio/CSGO-Toolbox/releases)
+[![stars](https://img.shields.io/github/stars/Purp16/CSGO-Toolbox.svg?style=flat&color=green)](https://github.com/Purp16/CSGO-Toolbox)
+[![fork](https://img.shields.io/github/forks/Purp16/CSGO-Toolbox.svg?style=flat&color=critical)](https://github.com/Purp16/CSGO-Toolbox)
+[![donate](https://img.shields.io/badge/$-donate-ff69b4.svg?style=flat)](https://github.com/Purp16/CSGO-Toolbox#捐赠)
+[![release](https://img.shields.io/github/release/Purp16/CSGO-Toolbox.svg?style=flat&color=blue)](https://github.com/Purp16/CSGO-Toolbox/releases)
 
 </div>
 
@@ -18,7 +22,7 @@ CSGO工具箱旨在游戏的各个方面给玩家带来便利，如设置的修�
 > 代码闭源，本仓库仅为官网代码
 
 <div align="center" >
-  <img src="https://api.star-history.com/svg?repos=One-Studio/CSGO-Toolbox&type=Date" alt="Star History Chart" style="width: 50%;" />
+  <img src="https://api.star-history.com/svg?repos=Purp16/CSGO-Toolbox&type=Date" alt="Star History Chart" style="width: 50%;" />
 </div>
 
 ### 技术栈
@@ -42,7 +46,7 @@ CSGO工具箱旨在游戏的各个方面给玩家带来便利，如设置的修�
 
 ## 下载
 
-- <https://github.com/One-Studio/CSGO-Toolbox/releases>
+- <https://github.com/Purp16/CSGO-Toolbox/releases>
 
 - <https://api.upup.cool/get/csgo-toolbox>
 
